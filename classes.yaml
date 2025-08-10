@@ -1,0 +1,7 @@
+names:
+- limit-30
+- limit-60
+- limit-90
+- park_sign
+- stop_sign
+nc: 5
